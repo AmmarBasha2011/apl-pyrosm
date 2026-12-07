@@ -2,7 +2,7 @@
   "name": "pyrosm",
   "package": "pyrosm",
   "version": "1.0.0",
-  "title": "مكتبة pyrosm — مكتبة pyrosm للغة APL للغة APL",
+  "title": "مكتبة pyrosm للغة APL",
   "description": "مكتبة pyrosm للغة APL. كلمات عربية للغة APL تلف حزمة pyrosm.",
   "entry": "pyrosm_funcs.py",
   "license": "PSF-2.0",
