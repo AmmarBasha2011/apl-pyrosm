@@ -1,20 +1,20 @@
 {
-  "name": "pyrosm",
-  "package": "pyrosm",
-  "version": "1.0.0",
-  "title": "مكتبة pyrosm للغة APL",
-  "description": "مكتبة pyrosm للغة APL. كلمات عربية للغة APL تلف حزمة pyrosm.",
-  "entry": "pyrosm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyrosm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyrosm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyrosm"
+ "name": "pyrosm",
+ "package": "pyrosm",
+ "version": "1.0.0",
+ "title": "مكتبة pyrosm للغة APL",
+ "description": "تحويل خرائط الشوارع إلى جداول جغرافية بأسماء عربية: الشبكات والحدود.",
+ "entry": "pyrosm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyrosm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyrosm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyrosm"
 }
